@@ -1,0 +1,2414 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"FontSmoothing"="2"
+"FontSmoothingType"=dword:00000002
+"FontSmoothingGamma"=dword:00000578
+"FontSmoothingOrientation"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\iLokDrvr]
+"Start"=dword:00000004
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\TPkd]
+"Start"=dword:00000004
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\PaceLicenseDServices]
+"Description"="Services for PACE Licensing Technology"
+"DisplayName"="PACE License Services"
+"ErrorControl"=dword:00000000
+"ImagePath"="C:\\Program Files (x86)\\Common Files\\PACE\\Services\\LicenseServices\\LDSvc.exe -u https://activation.paceap.com/InitiateActivation"
+"ObjectName"=""
+"Start"=dword:00000002
+"Type"=dword:00000010
+"WOW64"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwAuthorizedApplication]
+@="HNetCfg.FwAuthorizedApplication"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwAuthorizedApplication\CLSID]
+@="{EC9846B3-2762-4A6B-A214-6ACB603462D2}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwMgr]
+@="HNetCfg.FwMgr"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwMgr\CLSID]
+@="{304CE942-6E39-40D8-943A-B913C40C9CD4}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwOpenPort]
+@="HNetCfg.FwOpenPort"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwOpenPort\CLSID]
+@="{0CA545C6-37AD-4A6C-BF92-9F7610067EF5}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwPolicy2]
+@="HNetCfg.FwPolicy2"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwPolicy2\CLSID]
+@="{E2B3C97F-6AE1-41AC-817A-F6F92166D7DD}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwProduct]
+@="HNetCfg.FwProduct"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwProduct\CLSID]
+@="{9D745ED8-C514-4D1D-BF42-751FED2D5AC7}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwProducts]
+@="HNetCfg.FwProducts"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwProducts\CLSID]
+@="{CC19079B-8272-4D73-BB70-CDB533527B61}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwRule]
+@="HNetCfg.FwRule"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.FwRule\CLSID]
+@="{2C5BC43E-3369-4C33-AB0C-BE9469677AF4}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.NATUPnP]
+@="UPnPNAT"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.NATUPnP\CLSID]
+@="{AE1E00AA-3FD5-403C-8A27-2BBDC30CD0E1}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.NATUPnP\CurVer]
+@="HNetCfg.NATUPnP.1"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.NATUPnP.1]
+@="UPnPNAT"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\HNetCfg.NATUPnP.1\CLSID]
+@="{AE1E00AA-3FD5-403C-8A27-2BBDC30CD0E1}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\LDAPNamespace]
+@="LDAP Namespace Object"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\LDAPNamespace\CLSID]
+@="{228D9A82-C302-11CF-9AA4-00AA004A5691}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\Msxml2.MXNamespaceManager.4.0]
+@="MXNamespaceManager 4.0"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\Msxml2.MXNamespaceManager.4.0\CLSID]
+@="{88D969D6-F192-11D4-A65F-0040963251E5}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\Msxml2.MXNamespaceManager.6.0]
+@="MXNamespaceManager 6.0"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\Msxml2.MXNamespaceManager.6.0\CLSID]
+@="{88D96A11-F192-11D4-A65F-0040963251E5}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\PROTOCOLS\Name-Space Handler\mk]
+@="NameSpace Filter for MK:@MSITStore:..."
+
+[HKEY_LOCAL_MACHINE\Software\Classes\PROTOCOLS\Name-Space Handler\mk\*]
+"CLSID"="{9D148291-B9C8-11D0-A4CC-0000F80149F6}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\ShellNameSpace.ShellNameSpace]
+@="Shell Name Space"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\ShellNameSpace.ShellNameSpace\CLSID]
+@="{55136805-B2DE-11D1-B9F2-00A0C98BC547}"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\ShellNameSpace.ShellNameSpace\CurVer]
+@="ShellNameSpace.ShellNameSpace.1"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\ShellNameSpace.ShellNameSpace.1]
+@="Shell Name Space"
+
+[HKEY_LOCAL_MACHINE\Software\Classes\ShellNameSpace.ShellNameSpace.1\CLSID]
+@="{55136805-B2DE-11D1-B9F2-00A0C98BC547}"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography]
+"MachineGuid"="69d813da-1c29-41c3-a6fc-356a4ea4bc92"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Calais\Current]
+
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Calais\Readers]
+
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider\Microsoft Base Cryptographic Provider v1.0]
+"Image Path"="C:\\windows\\system32\\rsaenh.dll"
+"Signature"=hex:de,ad,be,ef
+"Type"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider\Microsoft Base DSS and Diffie-Hellman Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\dssenh.dll"
+"Type"=dword:0000000d
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider\Microsoft Base DSS Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\dssenh.dll"
+"Type"=dword:00000003
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider\Microsoft DH SChannel Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\dssenh.dll"
+"Type"=dword:00000012
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider\Microsoft Enhanced Cryptographic Provider v1.0]
+"Image Path"="C:\\windows\\system32\\rsaenh.dll"
+"Signature"=hex:de,ad,be,ef
+"Type"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider\Microsoft Enhanced DSS and Diffie-Hellman Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\dssenh.dll"
+"Type"=dword:0000000d
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider\Microsoft Enhanced RSA and AES Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\rsaenh.dll"
+"Signature"=hex:de,ad,be,ef
+"Type"=dword:00000018
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider\Microsoft Enhanced RSA and AES Cryptographic Provider (Prototype)]
+"Image Path"="C:\\windows\\system32\\rsaenh.dll"
+"Signature"=hex:de,ad,be,ef
+"Type"=dword:00000018
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider\Microsoft RSA SChannel Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\rsaenh.dll"
+"Signature"=hex:de,ad,be,ef
+"Type"=dword:0000000c
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider\Microsoft Strong Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\rsaenh.dll"
+"Signature"=hex:de,ad,be,ef
+"Type"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider Types\Type 001]
+"Name"="Microsoft Enhanced Cryptographic Provider v1.0"
+"TypeName"="RSA Full (Signature and Key Exchange)"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider Types\Type 003]
+"Name"="Microsoft Base DSS Cryptographic Provider"
+"TypeName"="DSS Signature"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider Types\Type 012]
+"Name"="Microsoft RSA SChannel Cryptographic Provider"
+"TypeName"="RSA SChannel"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider Types\Type 013]
+"Name"="Microsoft Enhanced DSS and Diffie-Hellman Cryptographic Provider"
+"TypeName"="DSS Signature with Diffie-Hellman Key Exchange"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider Types\Type 018]
+"Name"="Microsoft DH SChannel Cryptographic Provider"
+"TypeName"="Diffie-Hellman SChannel"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Defaults\Provider Types\Type 024]
+"Name"="Microsoft Enhanced RSA and AES Cryptographic Provider"
+"TypeName"="RSA Full and AES"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CertDllOpenStoreProv\#16]
+"Dll"="cryptnet.dll"
+"FuncName"="LdapProvOpenStore"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CertDllOpenStoreProv\Ldap]
+"Dll"="cryptnet.dll"
+"FuncName"="LdapProvOpenStore"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{000C10F1-0000-0000-C000-000000000046}]
+"Dll"="MSISIP.DLL"
+"FuncName"="MsiSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{9BA61D3F-E73A-11D0-8CD2-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{C689AAB8-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{C689AAB9-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{C689AABA-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{DE351A42-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{DE351A43-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{000C10F1-0000-0000-C000-000000000046}]
+"Dll"="MSISIP.DLL"
+"FuncName"="MsiSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{9BA61D3F-E73A-11D0-8CD2-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{C689AAB8-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{C689AAB9-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{C689AABA-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{DE351A42-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{DE351A43-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllIsMyFileType2\{000C10F1-0000-0000-C000-000000000046}]
+"Dll"="MSISIP.DLL"
+"FuncName"="MsiSIPIsMyTypeOfFile"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{000C10F1-0000-0000-C000-000000000046}]
+"Dll"="MSISIP.DLL"
+"FuncName"="MsiSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{9BA61D3F-E73A-11D0-8CD2-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{C689AAB8-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{C689AAB9-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{C689AABA-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{DE351A42-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{DE351A43-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{000C10F1-0000-0000-C000-000000000046}]
+"Dll"="MSISIP.DLL"
+"FuncName"="MsiSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{9BA61D3F-E73A-11D0-8CD2-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{C689AAB8-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{C689AAB9-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{C689AABA-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{DE351A42-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{DE351A43-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{000C10F1-0000-0000-C000-000000000046}]
+"Dll"="MSISIP.DLL"
+"FuncName"="MsiSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{9BA61D3F-E73A-11D0-8CD2-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{C689AAB8-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{C689AAB9-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{C689AABA-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{DE351A42-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{DE351A43-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CertDllVerifyRevocation\DEFAULT]
+"Dll"=str(7):"cryptnet.dll\0"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2000]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpAgencyInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2001]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcMinimalCriteriaInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2002]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcFinancialCriteriaInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2003]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcIndirectDataContentDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2004]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcPeImageDataDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2005]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2006]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcStatementTypeDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2007]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpOpusInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2008]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2009]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2130]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSigInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2221]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatNameValueDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2222]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatMemberInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.12.2.1]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatNameValueDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.12.2.2]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatMemberInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.16.1.1]
+"Dll"="cryptdlg.dll"
+"FuncName"="DecodeAttrSequence"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.16.4]
+"Dll"="cryptdlg.dll"
+"FuncName"="DecodeRecipientID"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.10]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpAgencyInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.11]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcStatementTypeDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.12]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpOpusInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.15]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcPeImageDataDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.20]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.25]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.26]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcMinimalCriteriaInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.27]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcFinancialCriteriaInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.28]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.30]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSigInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.4]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcIndirectDataContentDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2000]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpAgencyInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2001]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcMinimalCriteriaInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2002]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcFinancialCriteriaInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2003]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcIndirectDataContentEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2004]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcPeImageDataEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2005]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2006]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcStatementTypeEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2007]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpOpusInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2008]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2009]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2130]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSigInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2221]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatNameValueEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2222]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatMemberInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.12.2.1]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatNameValueEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.12.2.2]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatMemberInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.16.1.1]
+"Dll"="cryptdlg.dll"
+"FuncName"="EncodeAttrSequence"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.16.4]
+"Dll"="cryptdlg.dll"
+"FuncName"="EncodeRecipientID"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.10]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpAgencyInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.11]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcStatementTypeEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.12]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpOpusInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.15]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcPeImageDataEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.20]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.25]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.26]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcMinimalCriteriaInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.27]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcFinancialCriteriaInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.28]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.30]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSigInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.4]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcIndirectDataContentEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllFormatObject\1.3.6.1.5.5.7.3.4]
+"Dll"="cryptdlg.dll"
+"FuncName"="FormatPKIXEmailProtection"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\OID\EncodingType 1\CryptDllFormatObject\2.5.29.32]
+"Dll"="cryptdlg.dll"
+"FuncName"="FormatVerisignExtension"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\CertCheck\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\CertCheck\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\CertCheck\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\CertCheck\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\CertCheck\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\CertCheck\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\CertCheck\{7801EBD0-CF4B-11D0-851F-0060979387EA}]
+"$DLL"="cryptdlg.dll"
+"$Function"="CertTrustCertPolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\CertCheck\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\CertCheck\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\CertCheck\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Certificate\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Certificate\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Certificate\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Certificate\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="HTTPSCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Certificate\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Certificate\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Certificate\{7801EBD0-CF4B-11D0-851F-0060979387EA}]
+"$DLL"="wintrust.dll"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Certificate\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Certificate\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Certificate\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="GenericChainCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Cleanup\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Cleanup\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Cleanup\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="OfficeCleanupPolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Cleanup\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Cleanup\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Cleanup\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Cleanup\{7801EBD0-CF4B-11D0-851F-0060979387EA}]
+"$DLL"="cryptdlg.dll"
+"$Function"="CertTrustCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Cleanup\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Cleanup\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="DriverCleanupPolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Cleanup\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\DiagnosticPolicy\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubDumpStructure"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubAuthenticode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubAuthenticode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubAuthenticode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="HTTPSFinalProv"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubAuthenticode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubAuthenticode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{7801EBD0-CF4B-11D0-851F-0060979387EA}]
+"$DLL"="cryptdlg.dll"
+"$Function"="CertTrustFinalPolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubAuthenticode"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="DriverFinalPolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="GenericChainFinalProv"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Initialization\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubInitialize"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Initialization\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubDefCertInit"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Initialization\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="OfficeInitializePolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Initialization\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubInitialize"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Initialization\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubInitialize"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Initialization\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubInitialize"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Initialization\{7801EBD0-CF4B-11D0-851F-0060979387EA}]
+"$DLL"="cryptdlg.dll"
+"$Function"="CertTrustInit"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Initialization\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubInitialize"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Initialization\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="DriverInitializePolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Initialization\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubInitialize"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Message\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Message\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Message\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Message\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Message\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Message\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Message\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Message\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Message\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Signature\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Signature\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Signature\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Signature\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Signature\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Signature\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Signature\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Signature\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Signature\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Usages\1.3.6.1.4.1.311.10.3.3]
+"$DLL"="WINTRUST.DLL"
+"CallbackAllocFunction"="SoftpubLoadDefUsageCallData"
+"CallbackFreeFunction"="SoftpubFreeDefUsageCallData"
+"DefaultId"="{573E31F8-AABA-11D0-8CCB-00C04FC295EE}"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Usages\1.3.6.1.5.5.7.3.1]
+"$DLL"="WINTRUST.DLL"
+"CallbackAllocFunction"="SoftpubLoadDefUsageCallData"
+"CallbackFreeFunction"="SoftpubFreeDefUsageCallData"
+"DefaultId"="{573E31F8-AABA-11D0-8CCB-00C04FC295EE}"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Usages\1.3.6.1.5.5.7.3.2]
+"$DLL"="WINTRUST.DLL"
+"CallbackAllocFunction"="SoftpubLoadDefUsageCallData"
+"CallbackFreeFunction"="SoftpubFreeDefUsageCallData"
+"DefaultId"="{573E31F8-AABA-11D0-8CCB-00C04FC295EE}"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Usages\1.3.6.1.5.5.7.3.3]
+"DefaultId"="{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Providers\Trust\Usages\2.16.840.1.113730.4.1]
+"$DLL"="WINTRUST.DLL"
+"CallbackAllocFunction"="SoftpubLoadDefUsageCallData"
+"CallbackFreeFunction"="SoftpubFreeDefUsageCallData"
+"DefaultId"="{573E31F8-AABA-11D0-8CCB-00C04FC295EE}"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Cryptography\Services]
+
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Explorer\Desktop\Namespace\{450D8FBA-AD25-11D0-98A8-0800361B1103}]
+@="My Documents"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Explorer\Desktop\Namespace\{645FF040-5081-101B-9F08-00AA002F954E}]
+@="Trash"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Explorer\Desktop\Namespace\{9D20AAE8-0625-44B0-9CA7-71889C2254D9}]
+@="/"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\Namespace\{21EC2020-3AEA-1069-A2DD-08002B30309D}]
+@="Control Panel"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap]
+@=""
+"IntranetName"=dword:00000001
+"ProxyByPass"=dword:00000001
+"UNCAsIntranet"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\Domains]
+@=""
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\ProtocolDefaults]
+@=""
+"@ivt"=dword:00000001
+"file"=dword:00000003
+"ftp"=dword:00000003
+"http"=dword:00000003
+"https"=dword:00000003
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\Ranges]
+@=""
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\0]
+@=""
+"1001"=dword:00000000
+"1004"=dword:00000000
+"1200"=dword:00000000
+"1201"=dword:00000001
+"1400"=dword:00000000
+"1402"=dword:00000000
+"1405"=dword:00000000
+"1406"=dword:00000000
+"1407"=dword:00000000
+"1601"=dword:00000000
+"1604"=dword:00000000
+"1605"=dword:00000000
+"1606"=dword:00000000
+"1607"=dword:00000000
+"1608"=dword:00000000
+"1609"=dword:00000001
+"1800"=dword:00000000
+"1802"=dword:00000000
+"1803"=dword:00000000
+"1804"=dword:00000000
+"1805"=dword:00000000
+"1A00"=dword:00000000
+"1A02"=dword:00000000
+"1A03"=dword:00000000
+"1A04"=dword:00000000
+"1A05"=dword:00000000
+"1A06"=dword:00000000
+"1A10"=dword:00000000
+"1C00"=dword:00020000
+"1E05"=dword:00030000
+"CurrentLevel"=dword:00000000
+"Description"="Your computer"
+"DisplayName"="My Computer"
+"Flags"=dword:00000021
+"Icon"="explorer.exe#0100"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\1]
+@=""
+"1001"=dword:00000001
+"1004"=dword:00000003
+"1200"=dword:00000000
+"1201"=dword:00000003
+"1400"=dword:00000000
+"1402"=dword:00000000
+"1405"=dword:00000000
+"1406"=dword:00000001
+"1407"=dword:00000000
+"1601"=dword:00000000
+"1604"=dword:00000000
+"1605"=dword:00000000
+"1606"=dword:00000000
+"1607"=dword:00000000
+"1608"=dword:00000000
+"1609"=dword:00000001
+"1800"=dword:00000001
+"1802"=dword:00000000
+"1803"=dword:00000000
+"1804"=dword:00000001
+"1805"=dword:00000000
+"1A00"=dword:00020000
+"1A02"=dword:00000000
+"1A03"=dword:00000000
+"1A04"=dword:00000000
+"1A05"=dword:00000000
+"1A06"=dword:00000000
+"1A10"=dword:00000000
+"1C00"=dword:00020000
+"1E05"=dword:00020000
+"CurrentLevel"=dword:00010500
+"Description"="This zone contains all Web sites that are on your organization's intranet."
+"DisplayName"="Local intranet"
+"Flags"=dword:000000db
+"Icon"="shell32.dll#0018"
+"MinLevel"=dword:00010000
+"RecommendedLevel"=dword:00010500
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\2]
+@=""
+"1001"=dword:00000000
+"1004"=dword:00000001
+"1200"=dword:00000000
+"1201"=dword:00000001
+"1400"=dword:00000000
+"1402"=dword:00000000
+"1405"=dword:00000000
+"1406"=dword:00000000
+"1407"=dword:00000000
+"1601"=dword:00000000
+"1604"=dword:00000000
+"1605"=dword:00000000
+"1606"=dword:00000000
+"1607"=dword:00000000
+"1608"=dword:00000000
+"1609"=dword:00000001
+"1800"=dword:00000000
+"1802"=dword:00000000
+"1803"=dword:00000000
+"1804"=dword:00000000
+"1805"=dword:00000000
+"1A00"=dword:00000000
+"1A02"=dword:00000000
+"1A03"=dword:00000000
+"1A04"=dword:00000000
+"1A05"=dword:00000000
+"1A06"=dword:00000000
+"1A10"=dword:00000000
+"1C00"=dword:00030000
+"1E05"=dword:00030000
+"CurrentLevel"=dword:00010000
+"Description"="This zone contains Web sites that you trust not to damage your computer or data."
+"DisplayName"="Trusted sites"
+"Flags"=dword:00000047
+"Icon"="inetcpl.cpl#00004480"
+"MinLevel"=dword:00010000
+"RecommendedLevel"=dword:00010000
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3]
+@=""
+"1001"=dword:00000001
+"1004"=dword:00000003
+"1200"=dword:00000000
+"1201"=dword:00000003
+"1400"=dword:00000000
+"1402"=dword:00000000
+"1405"=dword:00000000
+"1406"=dword:00000003
+"1407"=dword:00000000
+"1601"=dword:00000001
+"1604"=dword:00000000
+"1605"=dword:00000000
+"1606"=dword:00000000
+"1607"=dword:00000000
+"1608"=dword:00000000
+"1609"=dword:00000001
+"1800"=dword:00000001
+"1802"=dword:00000000
+"1803"=dword:00000000
+"1804"=dword:00000001
+"1805"=dword:00000001
+"1A00"=dword:00020000
+"1A02"=dword:00000000
+"1A03"=dword:00000000
+"1A04"=dword:00000003
+"1A05"=dword:00000001
+"1A06"=dword:00000000
+"1A10"=dword:00000001
+"1C00"=dword:00010000
+"1E05"=dword:00020000
+"CurrentLevel"=dword:00011000
+"Description"="This zone contains all Web sites you haven't placed in other zones."
+"DisplayName"="Internet"
+"Flags"=dword:00000001
+"Icon"="inetcpl.cpl#001313"
+"MinLevel"=dword:00011000
+"RecommendedLevel"=dword:00011000
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4]
+@=""
+"1001"=dword:00000003
+"1004"=dword:00000003
+"1200"=dword:00000003
+"1201"=dword:00000003
+"1400"=dword:00000003
+"1402"=dword:00000003
+"1405"=dword:00000003
+"1406"=dword:00000003
+"1407"=dword:00000003
+"1601"=dword:00000001
+"1604"=dword:00000001
+"1605"=dword:00000000
+"1606"=dword:00000003
+"1607"=dword:00000003
+"1608"=dword:00000003
+"1609"=dword:00000001
+"1800"=dword:00000003
+"1802"=dword:00000001
+"1803"=dword:00000003
+"1804"=dword:00000003
+"1805"=dword:00000001
+"1A00"=dword:00010000
+"1A02"=dword:00000003
+"1A03"=dword:00000003
+"1A04"=dword:00000003
+"1A05"=dword:00000003
+"1A06"=dword:00000003
+"1A10"=dword:00000003
+"1C00"=dword:00000000
+"1E05"=dword:00010000
+"CurrentLevel"=dword:00012000
+"Description"="This zone contains Web sites that could potentially damage your computer or data."
+"DisplayName"="Restricted sites"
+"Flags"=dword:00000003
+"Icon"="inetcpl.cpl#00004481"
+"MinLevel"=dword:00012000
+"RecommendedLevel"=dword:00012000
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\WindowsRuntime\ActivatableClassId\Windows.Graphics.Holographic.HolographicSpace]
+"DllPath"="C:\\windows\\system32\\windows.perception.stub.dll"
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\WindowsRuntime\ActivatableClassId\Windows.Security.Cryptography.CryptographicBuffer]
+"DllPath"="C:\\windows\\system32\\cryptowinrt.dll"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Calais\Current]
+#link
+"SymbolicLinkValue"=hex(6):5c,00,52,00,65,00,67,00,69,00,73,00,74,00,72,00,79,\
+  00,5c,00,4d,00,61,00,63,00,68,00,69,00,6e,00,65,00,5c,00,53,00,6f,00,66,00,\
+  74,00,77,00,61,00,72,00,65,00,5c,00,4d,00,69,00,63,00,72,00,6f,00,73,00,6f,\
+  00,66,00,74,00,5c,00,43,00,72,00,79,00,70,00,74,00,6f,00,67,00,72,00,61,00,\
+  70,00,68,00,79,00,5c,00,43,00,61,00,6c,00,61,00,69,00,73,00,5c,00,43,00,75,\
+  00,72,00,72,00,65,00,6e,00,74,00
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Calais\Readers]
+#link
+"SymbolicLinkValue"=hex(6):5c,00,52,00,65,00,67,00,69,00,73,00,74,00,72,00,79,\
+  00,5c,00,4d,00,61,00,63,00,68,00,69,00,6e,00,65,00,5c,00,53,00,6f,00,66,00,\
+  74,00,77,00,61,00,72,00,65,00,5c,00,4d,00,69,00,63,00,72,00,6f,00,73,00,6f,\
+  00,66,00,74,00,5c,00,43,00,72,00,79,00,70,00,74,00,6f,00,67,00,72,00,61,00,\
+  70,00,68,00,79,00,5c,00,43,00,61,00,6c,00,61,00,69,00,73,00,5c,00,52,00,65,\
+  00,61,00,64,00,65,00,72,00,73,00
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider\Microsoft Base Cryptographic Provider v1.0]
+"Image Path"="C:\\windows\\system32\\rsaenh.dll"
+"Signature"=hex:de,ad,be,ef
+"Type"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider\Microsoft Base DSS and Diffie-Hellman Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\dssenh.dll"
+"Type"=dword:0000000d
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider\Microsoft Base DSS Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\dssenh.dll"
+"Type"=dword:00000003
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider\Microsoft DH SChannel Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\dssenh.dll"
+"Type"=dword:00000012
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider\Microsoft Enhanced Cryptographic Provider v1.0]
+"Image Path"="C:\\windows\\system32\\rsaenh.dll"
+"Signature"=hex:de,ad,be,ef
+"Type"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider\Microsoft Enhanced DSS and Diffie-Hellman Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\dssenh.dll"
+"Type"=dword:0000000d
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider\Microsoft Enhanced RSA and AES Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\rsaenh.dll"
+"Signature"=hex:de,ad,be,ef
+"Type"=dword:00000018
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider\Microsoft Enhanced RSA and AES Cryptographic Provider (Prototype)]
+"Image Path"="C:\\windows\\system32\\rsaenh.dll"
+"Signature"=hex:de,ad,be,ef
+"Type"=dword:00000018
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider\Microsoft RSA SChannel Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\rsaenh.dll"
+"Signature"=hex:de,ad,be,ef
+"Type"=dword:0000000c
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider\Microsoft Strong Cryptographic Provider]
+"Image Path"="C:\\windows\\system32\\rsaenh.dll"
+"Signature"=hex:de,ad,be,ef
+"Type"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider Types\Type 001]
+"Name"="Microsoft Enhanced Cryptographic Provider v1.0"
+"TypeName"="RSA Full (Signature and Key Exchange)"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider Types\Type 003]
+"Name"="Microsoft Base DSS Cryptographic Provider"
+"TypeName"="DSS Signature"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider Types\Type 012]
+"Name"="Microsoft RSA SChannel Cryptographic Provider"
+"TypeName"="RSA SChannel"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider Types\Type 013]
+"Name"="Microsoft Enhanced DSS and Diffie-Hellman Cryptographic Provider"
+"TypeName"="DSS Signature with Diffie-Hellman Key Exchange"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider Types\Type 018]
+"Name"="Microsoft DH SChannel Cryptographic Provider"
+"TypeName"="Diffie-Hellman SChannel"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Defaults\Provider Types\Type 024]
+"Name"="Microsoft Enhanced RSA and AES Cryptographic Provider"
+"TypeName"="RSA Full and AES"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CertDllOpenStoreProv\#16]
+"Dll"="cryptnet.dll"
+"FuncName"="LdapProvOpenStore"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CertDllOpenStoreProv\Ldap]
+"Dll"="cryptnet.dll"
+"FuncName"="LdapProvOpenStore"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{000C10F1-0000-0000-C000-000000000046}]
+"Dll"="MSISIP.DLL"
+"FuncName"="MsiSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{9BA61D3F-E73A-11D0-8CD2-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{C689AAB8-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{C689AAB9-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{C689AABA-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{DE351A42-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllCreateIndirectData\{DE351A43-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPCreateIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{000C10F1-0000-0000-C000-000000000046}]
+"Dll"="MSISIP.DLL"
+"FuncName"="MsiSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{9BA61D3F-E73A-11D0-8CD2-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{C689AAB8-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{C689AAB9-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{C689AABA-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{DE351A42-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllGetSignedDataMsg\{DE351A43-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPGetSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllIsMyFileType2\{000C10F1-0000-0000-C000-000000000046}]
+"Dll"="MSISIP.DLL"
+"FuncName"="MsiSIPIsMyTypeOfFile"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{000C10F1-0000-0000-C000-000000000046}]
+"Dll"="MSISIP.DLL"
+"FuncName"="MsiSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{9BA61D3F-E73A-11D0-8CD2-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{C689AAB8-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{C689AAB9-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{C689AABA-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{DE351A42-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllPutSignedDataMsg\{DE351A43-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPPutSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{000C10F1-0000-0000-C000-000000000046}]
+"Dll"="MSISIP.DLL"
+"FuncName"="MsiSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{9BA61D3F-E73A-11D0-8CD2-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{C689AAB8-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{C689AAB9-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{C689AABA-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{DE351A42-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllRemoveSignedDataMsg\{DE351A43-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPRemoveSignedDataMsg"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{000C10F1-0000-0000-C000-000000000046}]
+"Dll"="MSISIP.DLL"
+"FuncName"="MsiSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{9BA61D3F-E73A-11D0-8CD2-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{C689AAB8-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{C689AAB9-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{C689AABA-8E78-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{DE351A42-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 0\CryptSIPDllVerifyIndirectData\{DE351A43-8E59-11D0-8C47-00C04FC295EE}]
+"Dll"="WINTRUST.DLL"
+"FuncName"="CryptSIPVerifyIndirectData"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CertDllVerifyRevocation\DEFAULT]
+"Dll"=str(7):"cryptnet.dll\0"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2000]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpAgencyInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2001]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcMinimalCriteriaInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2002]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcFinancialCriteriaInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2003]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcIndirectDataContentDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2004]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcPeImageDataDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2005]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2006]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcStatementTypeDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2007]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpOpusInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2008]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2009]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2130]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSigInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2221]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatNameValueDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\#2222]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatMemberInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.12.2.1]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatNameValueDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.12.2.2]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatMemberInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.16.1.1]
+"Dll"="cryptdlg.dll"
+"FuncName"="DecodeAttrSequence"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.16.4]
+"Dll"="cryptdlg.dll"
+"FuncName"="DecodeRecipientID"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.10]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpAgencyInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.11]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcStatementTypeDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.12]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpOpusInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.15]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcPeImageDataDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.20]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.25]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.26]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcMinimalCriteriaInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.27]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcFinancialCriteriaInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.28]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.30]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSigInfoDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllDecodeObject\1.3.6.1.4.1.311.2.1.4]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcIndirectDataContentDecode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2000]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpAgencyInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2001]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcMinimalCriteriaInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2002]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcFinancialCriteriaInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2003]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcIndirectDataContentEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2004]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcPeImageDataEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2005]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2006]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcStatementTypeEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2007]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpOpusInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2008]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2009]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2130]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSigInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2221]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatNameValueEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\#2222]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatMemberInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.12.2.1]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatNameValueEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.12.2.2]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1CatMemberInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.16.1.1]
+"Dll"="cryptdlg.dll"
+"FuncName"="EncodeAttrSequence"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.16.4]
+"Dll"="cryptdlg.dll"
+"FuncName"="EncodeRecipientID"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.10]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpAgencyInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.11]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcStatementTypeEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.12]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSpOpusInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.15]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcPeImageDataEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.20]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.25]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.26]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcMinimalCriteriaInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.27]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcFinancialCriteriaInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.28]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcLinkEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.30]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcSigInfoEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllEncodeObject\1.3.6.1.4.1.311.2.1.4]
+"Dll"="WINTRUST.DLL"
+"FuncName"="WVTAsn1SpcIndirectDataContentEncode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllFormatObject\1.3.6.1.5.5.7.3.4]
+"Dll"="cryptdlg.dll"
+"FuncName"="FormatPKIXEmailProtection"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\OID\EncodingType 1\CryptDllFormatObject\2.5.29.32]
+"Dll"="cryptdlg.dll"
+"FuncName"="FormatVerisignExtension"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\CertCheck\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\CertCheck\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\CertCheck\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\CertCheck\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\CertCheck\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\CertCheck\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\CertCheck\{7801EBD0-CF4B-11D0-851F-0060979387EA}]
+"$DLL"="cryptdlg.dll"
+"$Function"="CertTrustCertPolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\CertCheck\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\CertCheck\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\CertCheck\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCheckCert"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Certificate\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Certificate\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Certificate\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Certificate\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="HTTPSCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Certificate\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Certificate\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Certificate\{7801EBD0-CF4B-11D0-851F-0060979387EA}]
+"$DLL"="wintrust.dll"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Certificate\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Certificate\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="WintrustCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Certificate\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="GenericChainCertificateTrust"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Cleanup\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Cleanup\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Cleanup\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="OfficeCleanupPolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Cleanup\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Cleanup\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Cleanup\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Cleanup\{7801EBD0-CF4B-11D0-851F-0060979387EA}]
+"$DLL"="cryptdlg.dll"
+"$Function"="CertTrustCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Cleanup\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Cleanup\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="DriverCleanupPolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Cleanup\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubCleanup"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\DiagnosticPolicy\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubDumpStructure"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubAuthenticode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubAuthenticode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubAuthenticode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="HTTPSFinalProv"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubAuthenticode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubAuthenticode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{7801EBD0-CF4B-11D0-851F-0060979387EA}]
+"$DLL"="cryptdlg.dll"
+"$Function"="CertTrustFinalPolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubAuthenticode"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="DriverFinalPolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\FinalPolicy\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="GenericChainFinalProv"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Initialization\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubInitialize"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Initialization\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubDefCertInit"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Initialization\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="OfficeInitializePolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Initialization\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubInitialize"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Initialization\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubInitialize"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Initialization\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubInitialize"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Initialization\{7801EBD0-CF4B-11D0-851F-0060979387EA}]
+"$DLL"="cryptdlg.dll"
+"$Function"="CertTrustInit"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Initialization\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubInitialize"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Initialization\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="DriverInitializePolicy"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Initialization\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubInitialize"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Message\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Message\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Message\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Message\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Message\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Message\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Message\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Message\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Message\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadMessage"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Signature\{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Signature\{189A3842-3041-11D1-85E1-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Signature\{5555C2CD-17FB-11D1-85C4-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Signature\{573E31F8-AABA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Signature\{573E31F8-DDBA-11D0-8CCB-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Signature\{64B9D180-8DA2-11CF-8736-00AA00A485EB}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Signature\{C6B2E8D0-E005-11CF-A134-00C04FD7BF43}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Signature\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Signature\{FC451C16-AC75-11D1-B4B8-00C04FB66EA0}]
+"$DLL"="WINTRUST.DLL"
+"$Function"="SoftpubLoadSignature"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Usages\1.3.6.1.4.1.311.10.3.3]
+"$DLL"="WINTRUST.DLL"
+"CallbackAllocFunction"="SoftpubLoadDefUsageCallData"
+"CallbackFreeFunction"="SoftpubFreeDefUsageCallData"
+"DefaultId"="{573E31F8-AABA-11D0-8CCB-00C04FC295EE}"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Usages\1.3.6.1.5.5.7.3.1]
+"$DLL"="WINTRUST.DLL"
+"CallbackAllocFunction"="SoftpubLoadDefUsageCallData"
+"CallbackFreeFunction"="SoftpubFreeDefUsageCallData"
+"DefaultId"="{573E31F8-AABA-11D0-8CCB-00C04FC295EE}"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Usages\1.3.6.1.5.5.7.3.2]
+"$DLL"="WINTRUST.DLL"
+"CallbackAllocFunction"="SoftpubLoadDefUsageCallData"
+"CallbackFreeFunction"="SoftpubFreeDefUsageCallData"
+"DefaultId"="{573E31F8-AABA-11D0-8CCB-00C04FC295EE}"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Usages\1.3.6.1.5.5.7.3.3]
+"DefaultId"="{00AAC56B-CD44-11D0-8CC2-00C04FC295EE}"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Providers\Trust\Usages\2.16.840.1.113730.4.1]
+"$DLL"="WINTRUST.DLL"
+"CallbackAllocFunction"="SoftpubLoadDefUsageCallData"
+"CallbackFreeFunction"="SoftpubFreeDefUsageCallData"
+"DefaultId"="{573E31F8-AABA-11D0-8CCB-00C04FC295EE}"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Cryptography\Services]
+#link
+"SymbolicLinkValue"=hex(6):5c,00,52,00,65,00,67,00,69,00,73,00,74,00,72,00,79,\
+  00,5c,00,4d,00,61,00,63,00,68,00,69,00,6e,00,65,00,5c,00,53,00,6f,00,66,00,\
+  74,00,77,00,61,00,72,00,65,00,5c,00,4d,00,69,00,63,00,72,00,6f,00,73,00,6f,\
+  00,66,00,74,00,5c,00,43,00,72,00,79,00,70,00,74,00,6f,00,67,00,72,00,61,00,\
+  70,00,68,00,79,00,5c,00,53,00,65,00,72,00,76,00,69,00,63,00,65,00,73,00
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Explorer\Desktop\Namespace\{450D8FBA-AD25-11D0-98A8-0800361B1103}]
+@="My Documents"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Explorer\Desktop\Namespace\{645FF040-5081-101B-9F08-00AA002F954E}]
+@="Trash"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Explorer\Desktop\Namespace\{9D20AAE8-0625-44B0-9CA7-71889C2254D9}]
+@="/"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\Namespace\{21EC2020-3AEA-1069-A2DD-08002B30309D}]
+@="Control Panel"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Internet Settings\5.0\User Agent\Post Platform]
+".NET CLR 2.0.50727"=""
+".NET CLR 3.0.30729"=""
+".NET CLR 3.5.30729"=""
+".NET4.0C"=""
+".NET4.0E"=""
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap]
+@=""
+"IntranetName"=dword:00000001
+"ProxyByPass"=dword:00000001
+"UNCAsIntranet"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\Domains]
+@=""
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\ProtocolDefaults]
+@=""
+"@ivt"=dword:00000001
+"file"=dword:00000003
+"ftp"=dword:00000003
+"http"=dword:00000003
+"https"=dword:00000003
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\Ranges]
+@=""
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\0]
+@=""
+"1001"=dword:00000000
+"1004"=dword:00000000
+"1200"=dword:00000000
+"1201"=dword:00000001
+"1400"=dword:00000000
+"1402"=dword:00000000
+"1405"=dword:00000000
+"1406"=dword:00000000
+"1407"=dword:00000000
+"1601"=dword:00000000
+"1604"=dword:00000000
+"1605"=dword:00000000
+"1606"=dword:00000000
+"1607"=dword:00000000
+"1608"=dword:00000000
+"1609"=dword:00000001
+"1800"=dword:00000000
+"1802"=dword:00000000
+"1803"=dword:00000000
+"1804"=dword:00000000
+"1805"=dword:00000000
+"1A00"=dword:00000000
+"1A02"=dword:00000000
+"1A03"=dword:00000000
+"1A04"=dword:00000000
+"1A05"=dword:00000000
+"1A06"=dword:00000000
+"1A10"=dword:00000000
+"1C00"=dword:00020000
+"1E05"=dword:00030000
+"CurrentLevel"=dword:00000000
+"Description"="Your computer"
+"DisplayName"="My Computer"
+"Flags"=dword:00000021
+"Icon"="explorer.exe#0100"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\1]
+@=""
+"1001"=dword:00000001
+"1004"=dword:00000003
+"1200"=dword:00000000
+"1201"=dword:00000003
+"1400"=dword:00000000
+"1402"=dword:00000000
+"1405"=dword:00000000
+"1406"=dword:00000001
+"1407"=dword:00000000
+"1601"=dword:00000000
+"1604"=dword:00000000
+"1605"=dword:00000000
+"1606"=dword:00000000
+"1607"=dword:00000000
+"1608"=dword:00000000
+"1609"=dword:00000001
+"1800"=dword:00000001
+"1802"=dword:00000000
+"1803"=dword:00000000
+"1804"=dword:00000001
+"1805"=dword:00000000
+"1A00"=dword:00020000
+"1A02"=dword:00000000
+"1A03"=dword:00000000
+"1A04"=dword:00000000
+"1A05"=dword:00000000
+"1A06"=dword:00000000
+"1A10"=dword:00000000
+"1C00"=dword:00020000
+"1E05"=dword:00020000
+"CurrentLevel"=dword:00010500
+"Description"="This zone contains all Web sites that are on your organization's intranet."
+"DisplayName"="Local intranet"
+"Flags"=dword:000000db
+"Icon"="shell32.dll#0018"
+"MinLevel"=dword:00010000
+"RecommendedLevel"=dword:00010500
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\2]
+@=""
+"1001"=dword:00000000
+"1004"=dword:00000001
+"1200"=dword:00000000
+"1201"=dword:00000001
+"1400"=dword:00000000
+"1402"=dword:00000000
+"1405"=dword:00000000
+"1406"=dword:00000000
+"1407"=dword:00000000
+"1601"=dword:00000000
+"1604"=dword:00000000
+"1605"=dword:00000000
+"1606"=dword:00000000
+"1607"=dword:00000000
+"1608"=dword:00000000
+"1609"=dword:00000001
+"1800"=dword:00000000
+"1802"=dword:00000000
+"1803"=dword:00000000
+"1804"=dword:00000000
+"1805"=dword:00000000
+"1A00"=dword:00000000
+"1A02"=dword:00000000
+"1A03"=dword:00000000
+"1A04"=dword:00000000
+"1A05"=dword:00000000
+"1A06"=dword:00000000
+"1A10"=dword:00000000
+"1C00"=dword:00030000
+"1E05"=dword:00030000
+"CurrentLevel"=dword:00010000
+"Description"="This zone contains Web sites that you trust not to damage your computer or data."
+"DisplayName"="Trusted sites"
+"Flags"=dword:00000047
+"Icon"="inetcpl.cpl#00004480"
+"MinLevel"=dword:00010000
+"RecommendedLevel"=dword:00010000
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3]
+@=""
+"1001"=dword:00000001
+"1004"=dword:00000003
+"1200"=dword:00000000
+"1201"=dword:00000003
+"1400"=dword:00000000
+"1402"=dword:00000000
+"1405"=dword:00000000
+"1406"=dword:00000003
+"1407"=dword:00000000
+"1601"=dword:00000001
+"1604"=dword:00000000
+"1605"=dword:00000000
+"1606"=dword:00000000
+"1607"=dword:00000000
+"1608"=dword:00000000
+"1609"=dword:00000001
+"1800"=dword:00000001
+"1802"=dword:00000000
+"1803"=dword:00000000
+"1804"=dword:00000001
+"1805"=dword:00000001
+"1A00"=dword:00020000
+"1A02"=dword:00000000
+"1A03"=dword:00000000
+"1A04"=dword:00000003
+"1A05"=dword:00000001
+"1A06"=dword:00000000
+"1A10"=dword:00000001
+"1C00"=dword:00010000
+"1E05"=dword:00020000
+"CurrentLevel"=dword:00011000
+"Description"="This zone contains all Web sites you haven't placed in other zones."
+"DisplayName"="Internet"
+"Flags"=dword:00000001
+"Icon"="inetcpl.cpl#001313"
+"MinLevel"=dword:00011000
+"RecommendedLevel"=dword:00011000
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4]
+@=""
+"1001"=dword:00000003
+"1004"=dword:00000003
+"1200"=dword:00000003
+"1201"=dword:00000003
+"1400"=dword:00000003
+"1402"=dword:00000003
+"1405"=dword:00000003
+"1406"=dword:00000003
+"1407"=dword:00000003
+"1601"=dword:00000001
+"1604"=dword:00000001
+"1605"=dword:00000000
+"1606"=dword:00000003
+"1607"=dword:00000003
+"1608"=dword:00000003
+"1609"=dword:00000001
+"1800"=dword:00000003
+"1802"=dword:00000001
+"1803"=dword:00000003
+"1804"=dword:00000003
+"1805"=dword:00000001
+"1A00"=dword:00010000
+"1A02"=dword:00000003
+"1A03"=dword:00000003
+"1A04"=dword:00000003
+"1A05"=dword:00000003
+"1A06"=dword:00000003
+"1A10"=dword:00000003
+"1C00"=dword:00000000
+"1E05"=dword:00010000
+"CurrentLevel"=dword:00012000
+"Description"="This zone contains Web sites that could potentially damage your computer or data."
+"DisplayName"="Restricted sites"
+"Flags"=dword:00000003
+"Icon"="inetcpl.cpl#00004481"
+"MinLevel"=dword:00012000
+"RecommendedLevel"=dword:00012000
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\WindowsRuntime\ActivatableClassId\Windows.Graphics.Holographic.HolographicSpace]
+"DllPath"="C:\\windows\\system32\\windows.perception.stub.dll"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\WindowsRuntime\ActivatableClassId\Windows.Security.Cryptography.CryptographicBuffer]
+"DllPath"="C:\\windows\\system32\\cryptowinrt.dll"
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\SecurityProviders\Schannel\Protocols\SSL 2.0\Client]
+"DisabledByDefault"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\PaceLicenseDServices]
+"Description"="Services for PACE Licensing Technology"
+"DisplayName"="PACE License Services"
+"ErrorControl"=dword:00000000
+"FailureActions"=hex:00,00,00,00,00,00,00,00,00,00,00,00,03,00,00,00,4c,00,4f,\
+  00,01,00,00,00,d0,07,00,00,01,00,00,00,d0,07,00,00,01,00,00,00,d0,07,00,00
+"FailureActionsOnNonCrashFailures"=dword:00000001
+"ImagePath"="C:\\Program Files (x86)\\Common Files\\PACE\\Services\\LicenseServices\\LDSvc.exe -u https://activation.paceap.com/InitiateActivation"
+"ObjectName"=""
+"PreshutdownTimeout"=dword:0002bf20
+"Start"=dword:00000002
+"Type"=dword:00000010
+"WOW64"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\PaceLicenseDServices\TriggerInfo\0]
+"Action"=dword:00000001
+"Data0"=hex:63,00,6f,00,6d,00,5f,00,70,00,61,00,63,00,65,00,61,00,70,00,5f,00,\
+  65,00,64,00,65,00,6e,00,5f,00,6c,00,69,00,63,00,65,00,6e,00,73,00,65,00,64,\
+  00,5f,00,61,00,75,00,74,00,68,00,6f,00,72,00,69,00,7a,00,61,00,74,00,69,00,\
+  6f,00,6e,00,00,00
+"Data1"=hex:63,00,6f,00,6d,00,5f,00,70,00,61,00,63,00,65,00,61,00,70,00,5f,00,\
+  65,00,64,00,65,00,6e,00,5f,00,6c,00,69,00,63,00,65,00,6e,00,73,00,65,00,64,\
+  00,5f,00,61,00,63,00,74,00,69,00,76,00,61,00,74,00,69,00,6f,00,6e,00,66,00,\
+  72,00,6f,00,6e,00,74,00,65,00,6e,00,64,00,00,00
+"DataType0"=dword:00000002
+"DataType1"=dword:00000002
+"Guid"=hex:31,d1,81,1f,ac,3f,37,45,9e,0c,7e,7b,0c,2f,4b,55
+"Type"=dword:00000006
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings]
+"ProxyEnable"=dword:00000000
+"ProxyOverride"="*.local"
+"User Agent"="Mozilla/4.0 (compatible; MSIE 8.0; Win32)"
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap]
+@=""
+"IntranetName"=dword:00000001
+"ProxyByPass"=dword:00000001
+"UNCAsIntranet"=dword:00000001
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\Domains]
+@=""
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\ProtocolDefaults]
+@=""
+"@ivt"=dword:00000001
+"file"=dword:00000003
+"ftp"=dword:00000003
+"http"=dword:00000003
+"https"=dword:00000003
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\Ranges]
+@=""
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones]
+@=""
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\0]
+@=""
+"1001"=dword:00000000
+"1004"=dword:00000000
+"1200"=dword:00000000
+"1201"=dword:00000001
+"1400"=dword:00000000
+"1402"=dword:00000000
+"1405"=dword:00000000
+"1406"=dword:00000000
+"1407"=dword:00000000
+"1601"=dword:00000000
+"1604"=dword:00000000
+"1605"=dword:00000000
+"1606"=dword:00000000
+"1607"=dword:00000000
+"1608"=dword:00000000
+"1609"=dword:00000001
+"1800"=dword:00000000
+"1802"=dword:00000000
+"1803"=dword:00000000
+"1804"=dword:00000000
+"1805"=dword:00000000
+"1A00"=dword:00000000
+"1A02"=dword:00000000
+"1A03"=dword:00000000
+"1A04"=dword:00000000
+"1A05"=dword:00000000
+"1A06"=dword:00000000
+"1A10"=dword:00000000
+"1C00"=dword:00020000
+"1E05"=dword:00030000
+"CurrentLevel"=dword:00000000
+"Description"="Your computer"
+"DisplayName"="My Computer"
+"Flags"=dword:00000021
+"Icon"="explorer.exe#0100"
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\1]
+@=""
+"1001"=dword:00000001
+"1004"=dword:00000003
+"1200"=dword:00000000
+"1201"=dword:00000003
+"1400"=dword:00000000
+"1402"=dword:00000000
+"1405"=dword:00000000
+"1406"=dword:00000001
+"1407"=dword:00000000
+"1601"=dword:00000000
+"1604"=dword:00000000
+"1605"=dword:00000000
+"1606"=dword:00000000
+"1607"=dword:00000000
+"1608"=dword:00000000
+"1609"=dword:00000001
+"1800"=dword:00000001
+"1802"=dword:00000000
+"1803"=dword:00000000
+"1804"=dword:00000001
+"1805"=dword:00000000
+"1A00"=dword:00020000
+"1A02"=dword:00000000
+"1A03"=dword:00000000
+"1A04"=dword:00000000
+"1A05"=dword:00000000
+"1A06"=dword:00000000
+"1A10"=dword:00000000
+"1C00"=dword:00020000
+"1E05"=dword:00020000
+"CurrentLevel"=dword:00010500
+"Description"="This zone contains all Web sites that are on your organization's intranet."
+"DisplayName"="Local intranet"
+"Flags"=dword:000000db
+"Icon"="shell32.dll#0018"
+"MinLevel"=dword:00010000
+"RecommendedLevel"=dword:00010500
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\2]
+@=""
+"1001"=dword:00000000
+"1004"=dword:00000001
+"1200"=dword:00000000
+"1201"=dword:00000001
+"1400"=dword:00000000
+"1402"=dword:00000000
+"1405"=dword:00000000
+"1406"=dword:00000000
+"1407"=dword:00000000
+"1601"=dword:00000000
+"1604"=dword:00000000
+"1605"=dword:00000000
+"1606"=dword:00000000
+"1607"=dword:00000000
+"1608"=dword:00000000
+"1609"=dword:00000001
+"1800"=dword:00000000
+"1802"=dword:00000000
+"1803"=dword:00000000
+"1804"=dword:00000000
+"1805"=dword:00000000
+"1A00"=dword:00000000
+"1A02"=dword:00000000
+"1A03"=dword:00000000
+"1A04"=dword:00000000
+"1A05"=dword:00000000
+"1A06"=dword:00000000
+"1A10"=dword:00000000
+"1C00"=dword:00030000
+"1E05"=dword:00030000
+"CurrentLevel"=dword:00010000
+"Description"="This zone contains Web sites that you trust not to damage your computer or data."
+"DisplayName"="Trusted sites"
+"Flags"=dword:00000047
+"Icon"="inetcpl.cpl#00004480"
+"MinLevel"=dword:00010000
+"RecommendedLevel"=dword:00010000
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3]
+@=""
+"1001"=dword:00000001
+"1004"=dword:00000003
+"1200"=dword:00000000
+"1201"=dword:00000003
+"1400"=dword:00000000
+"1402"=dword:00000000
+"1405"=dword:00000000
+"1406"=dword:00000003
+"1407"=dword:00000000
+"1601"=dword:00000001
+"1604"=dword:00000000
+"1605"=dword:00000000
+"1606"=dword:00000000
+"1607"=dword:00000000
+"1608"=dword:00000000
+"1609"=dword:00000001
+"1800"=dword:00000001
+"1802"=dword:00000000
+"1803"=dword:00000000
+"1804"=dword:00000001
+"1805"=dword:00000001
+"1A00"=dword:00020000
+"1A02"=dword:00000000
+"1A03"=dword:00000000
+"1A04"=dword:00000003
+"1A05"=dword:00000001
+"1A06"=dword:00000000
+"1A10"=dword:00000001
+"1C00"=dword:00010000
+"1E05"=dword:00020000
+"CurrentLevel"=dword:00011000
+"Description"="This zone contains all Web sites you haven't placed in other zones."
+"DisplayName"="Internet"
+"Flags"=dword:00000001
+"Icon"="inetcpl.cpl#001313"
+"MinLevel"=dword:00011000
+"RecommendedLevel"=dword:00011000
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\4]
+@=""
+"1001"=dword:00000003
+"1004"=dword:00000003
+"1200"=dword:00000003
+"1201"=dword:00000003
+"1400"=dword:00000003
+"1402"=dword:00000003
+"1405"=dword:00000003
+"1406"=dword:00000003
+"1407"=dword:00000003
+"1601"=dword:00000001
+"1604"=dword:00000001
+"1605"=dword:00000000
+"1606"=dword:00000003
+"1607"=dword:00000003
+"1608"=dword:00000003
+"1609"=dword:00000001
+"1800"=dword:00000003
+"1802"=dword:00000001
+"1803"=dword:00000003
+"1804"=dword:00000003
+"1805"=dword:00000001
+"1A00"=dword:00010000
+"1A02"=dword:00000003
+"1A03"=dword:00000003
+"1A04"=dword:00000003
+"1A05"=dword:00000003
+"1A06"=dword:00000003
+"1A10"=dword:00000003
+"1C00"=dword:00000000
+"1E05"=dword:00010000
+"CurrentLevel"=dword:00012000
+"Description"="This zone contains Web sites that could potentially damage your computer or data."
+"DisplayName"="Restricted sites"
+"Flags"=dword:00000003
+"Icon"="inetcpl.cpl#00004481"
+"MinLevel"=dword:00012000
+"RecommendedLevel"=dword:00012000
